@@ -1,0 +1,77 @@
+RIVERSIDE GYM MEMBERSHIP REPORT
+========================================
+Report date: 2026-03-25
+Accepted members: 6
+Rejected records: 4
+
+MEMBER DETAILS
+----------------------------------------
+
+Member ID: M01
+Name: Alice Brown
+Plan: Basic
+Join date: 2026-01-05
+End date: 2026-02-04
+Visits: 12
+Membership status: Expired, 49 days ago
+Membership fee: R190.00
+
+Member ID: M02
+Name: Brian Dube
+Plan: Premium
+Join date: 2026-01-12
+End date: 2026-02-11
+Visits: 20
+Membership status: Expired, 42 days ago
+Membership fee: R450.00
+
+Member ID: M03
+Name: Chipo Moyo
+Plan: Standard
+Join date: 2026-02-01
+End date: 2026-03-03
+Visits: 8
+Membership status: Expired, 22 days ago
+Membership fee: R332.50
+
+Member ID: M08
+Name: Henry Adams
+Plan: Basic
+Join date: 2026-03-10
+End date: 2026-04-09
+Visits: 0
+Membership status: Active, 15 days left
+Membership fee: R200.00
+
+Member ID: M09
+Name: Ife Okafor
+Plan: Standard
+Join date: 2026-03-15
+End date: 2026-04-14
+Visits: 15
+Membership status: Active, 20 days left
+Membership fee: R315.00
+
+Member ID: M10
+Name: Jabu Zulu
+Plan: Premium
+Join date: 2026-03-20
+End date: 2026-04-19
+Visits: 3
+Membership status: Active, 25 days left
+Membership fee: R500.00
+
+REJECTED RECORDS
+----------------------------------------
+CSV line 5: M04 - Invalid membership plan.
+CSV line 6: M05 - invalid literal for int() with base 10: 'abc'
+CSV line 7: M06 - month must be in 1..12, not 13
+CSV line 8: M07 - Visits cannot be negative.
+
+SUMMARY
+----------------------------------------
+Total members: 6
+Discounted members: 4
+Total membership fees: R1987.50
+
+Report generated successfully.
